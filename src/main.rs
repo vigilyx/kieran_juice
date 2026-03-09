@@ -1,7 +1,7 @@
 /*
 By: <Mateo Machado>
 Date: 2026-03-09
-Program Details: <Program Description Here>
+Program Details: <This changes Farenheit to Celcius>
 */
 fn main() {
 use std::io;
